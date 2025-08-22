@@ -1,0 +1,42 @@
+
+#include <stdio.h>
+
+int main () {
+	
+	int num1;
+	printf("Enter number 1: ");
+	scanf("%d", &num1);
+	
+	int num2;
+	printf("Enter number 2: ");
+	scanf("%d", &num2);
+	
+	printf("Your first number is: %i\n", num1);
+	printf("Your second number is: %i\n", num2);
+	
+	printf("Choose an operation: ");
+	char operation;
+	scanf(" %c", &operation);
+
+	if (operation == '+') {
+	printf("Addition [+] Chosen\n");
+	int resultadd = num1 + num2;
+	printf("Result: %i", resultadd);
+	} 
+	if (operation == '-') {
+	printf("Subtraction [+] Chosen\n");
+	int resultsub = num1 - num2;
+	printf("Result: %i", resultsub);
+	} 
+	if (operation == '*') {
+	printf("Multiplication [+] Chosen\n");
+	int resultmult = num1 * num2;
+	printf("Result: %i", resultmult);
+	} 
+	if (operation == '/') {
+	printf("Division [/] Chosen\n");
+	int resultdiv = num1 / num2;
+	printf("Result: %i", resultdiv);
+	} 
+	return 0;
+}
