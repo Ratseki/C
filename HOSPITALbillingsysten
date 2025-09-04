@@ -1,0 +1,68 @@
+#include <stdio.h>
+
+int main() {
+	
+	char patientname[30];
+	int noDays, roomRate, labFee, proFee, quantity, medFee; 
+	float para = 12.00;
+	float amox = 45.00;
+	
+	printf("Enter Patient's Name: ");
+	scanf("%s",patientname);
+
+	printf("No of Days: ");
+	scanf("%d",&noDays);
+	
+	printf("Room Rate: ");
+	scanf("%d",&roomRate);
+	
+	int roomFee = noDays * roomRate;
+	
+	printf("Room Fee: %d\n",roomFee);
+	
+	printf("Laboratory Fee: ");
+	scanf("%d",&labFee);
+	
+	printf("Professional Fee: ");
+	scanf("%d",&proFee);
+	
+	printf("Amoxicillin Unit Price: 45.00\n");
+
+	int amount1 = amox * quantity;
+	
+	printf("Quantity: ");
+	scanf("%d",&quantity);
+	printf("Amount1: ");
+	scanf("%d",&amount1);
+	
+	printf("Paracetamol Unit Price: 12.00\n");
+	
+	printf("Quantity: ");
+	scanf("%d",&quantity);
+	printf("Amount2: ");
+	
+	int amount2 = para * quantity;
+	
+	scanf("%d",&amount2);
+
+	int totalamount = roomFee + labFee + proFee + amount1 + amount2;
+	
+	printf("Medical Insurance Fee: ");
+	scanf("%d",&medFee);
+	
+	int grandtotal = totalamount - medFee;
+	
+	printf("Grand Total: %d\n", grandtotal);
+	
+	int amountRec = totalamount;
+	
+	printf("Amount Received: %d\n", amountRec);
+	
+	int change = amountRec - grandtotal; 
+	
+	printf("Change: %d", change);
+	
+	
+
+
+}
