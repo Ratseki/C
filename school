@@ -62,7 +62,7 @@ int main()
 	if (finalgrade >= 75 && finalgrade <= 100) {
 		printf("Passed\n");
 	} else if (finalgrade >= 0 && finalgrade <= 74) {
-		printf("Passed\n");
+		printf("Failed\n");
 	} else if (finalgrade > 100) {
 		printf("Invalid grade\n");
 	}  else if (finalgrade < 50) {
