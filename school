@@ -1,0 +1,98 @@
+#include <stdio.h>
+/* mmp1.doc */
+int main()
+{
+	
+	printf("\t\t\tOLFU UNIVERSITY\n");
+	
+	int lecturegrade,finalgrade,laboratorygrade;
+	int studentnum,pe,me,fe,at;
+	int lpe, lme, lfe, mp;
+	char fname[10];
+	char lname[10];
+	
+	printf("Student Number: ");
+	scanf("%d",&studentnum);
+
+	printf("First Name: ");
+	scanf("%s",&fname);
+	printf("");
+	
+	printf("Last Name: ");
+	scanf("%s",&lname);
+
+	printf("\t\t\tLECTURE GRADE\n");
+	
+	printf("Prelim Exam: ");
+	scanf("%d",&pe);
+	
+	printf("Midterm Exam: ");
+	scanf("%d",&me);
+	
+	printf("Final Exam: ");
+	scanf("%d",&fe);
+	
+	printf("Assessment Task: ");
+	scanf("%d",&at);
+	
+	printf("\t\t\tLABORATORY GRADE\n");
+	
+	printf("Lab Prelim Exam: ");
+	scanf("%d",&lpe);
+	
+	printf("Lab Midterm Exam: ");
+	scanf("%d",&lme);
+	
+	printf("Lab Final Exam: ");
+	scanf("%d",&lfe);
+	
+	printf("Machine Problems: ");
+	scanf("%d",&mp);
+	
+	lecturegrade = (pe * .20) + (me * .20) + (fe * .20) + (at * .40);
+	laboratorygrade = (lpe * .20) + (lme * .20) + (lfe * .20) + (mp * .40);
+	finalgrade = (lecturegrade * .50) + (laboratorygrade * .50);
+	
+	printf("LECTURE GRADE: %d\n",lecturegrade);
+	printf("LABORATORY GRADE: %d\n",laboratorygrade);
+	printf("FINAL GRADE: %d\n",finalgrade);
+	
+	printf("\t\t\tREMARKS\n");
+	
+	if (finalgrade >= 75 && finalgrade <= 100) {
+		printf("Passed\n");
+	} else if (finalgrade >= 0 && finalgrade <= 74) {
+		printf("Passed\n");
+	} else if (finalgrade > 100) {
+		printf("Invalid grade\n");
+	}  else if (finalgrade < 50) {
+		printf("Invalid grade\n");
+	}
+	
+	printf("\t\t\tEQUIVALENT\n");
+	
+	if (finalgrade >= 98 && finalgrade <= 100) {
+    printf("1.00\n");
+	} else if (finalgrade >= 95 && finalgrade <= 97) {
+    printf("1.25\n");
+	} else if (finalgrade >= 92 && finalgrade <= 94) {
+    printf("1.50\n");
+	} else if (finalgrade >= 89 && finalgrade <= 91) {
+    printf("1.75\n");
+	} else if (finalgrade >= 86 && finalgrade <= 88) {
+    printf("2.00\n");
+	} else if (finalgrade >= 83 && finalgrade <= 85) {
+    printf("2.25\n");
+	} else if (finalgrade >= 80 && finalgrade <= 82) {
+    printf("2.50\n");
+	} else if (finalgrade >= 76 && finalgrade <= 79) {
+    printf("2.75\n");
+	} else if (finalgrade == 75) {
+    printf("3.00\n");
+	} else if (finalgrade < 75) {
+    printf("5.00\n");
+}
+
+
+	return 0;
+}
